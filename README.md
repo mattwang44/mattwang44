@@ -59,15 +59,15 @@
 <details><summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#76881](undefined) in [apache/airflow](https://github.com/apache/airflow)
-2. 🔒 Closed issue [#1267](https://github.com/python/python-docs-zh-tw/issues/1267) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-3.  Assigned issue [#1267](https://github.com/python/python-docs-zh-tw/issues/1267) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-4. 🔒 Closed issue [#1262](https://github.com/python/python-docs-zh-tw/issues/1262) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-5. 💪 Opened PR [#76881](undefined) in [apache/airflow](https://github.com/apache/airflow)
-6. ❌ Merged PR [#75060](undefined) in [apache/airflow](https://github.com/apache/airflow)
-7. ❌ Merged PR [#75380](undefined) in [apache/airflow](https://github.com/apache/airflow)
-8. ❌ Merged PR [#75135](undefined) in [apache/airflow](https://github.com/apache/airflow)
-9. 💪 Opened PR [#75379](undefined) in [apache/airflow](https://github.com/apache/airflow)
+1. ❌ Merged PR [#75379](undefined) in [apache/airflow](https://github.com/apache/airflow)
+2. ❌ Merged PR [#76881](undefined) in [apache/airflow](https://github.com/apache/airflow)
+3. 🔒 Closed issue [#1267](https://github.com/python/python-docs-zh-tw/issues/1267) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+4.  Assigned issue [#1267](https://github.com/python/python-docs-zh-tw/issues/1267) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+5. 🔒 Closed issue [#1262](https://github.com/python/python-docs-zh-tw/issues/1262) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+6. 💪 Opened PR [#76881](undefined) in [apache/airflow](https://github.com/apache/airflow)
+7. ❌ Merged PR [#75060](undefined) in [apache/airflow](https://github.com/apache/airflow)
+8. ❌ Merged PR [#75380](undefined) in [apache/airflow](https://github.com/apache/airflow)
+9. ❌ Merged PR [#75135](undefined) in [apache/airflow](https://github.com/apache/airflow)
 10. 💪 Opened PR [#75378](undefined) in [apache/airflow](https://github.com/apache/airflow)
 <!--END_SECTION:activity-->
 
