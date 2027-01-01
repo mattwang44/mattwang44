@@ -59,16 +59,16 @@
 <details><summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1285](https://github.com/python/python-docs-zh-tw/pull/1285#issuecomment-8184268577) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-2. ❌ Closed PR [#1285](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-3. ❌ Merged PR [#1288](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-4. 💪 Opened PR [#4317](undefined) in [jhaals/yopass](https://github.com/jhaals/yopass)
-5. 🗣 Commented on [#1269](https://github.com/python/python-docs-zh-tw/pull/1269#issuecomment-7304154826) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-6. 🗣 Commented on [#946](https://github.com/python/python-docs-zh-tw/issues/946#issuecomment-7303143945) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-7.  Assigned issue [#946](https://github.com/python/python-docs-zh-tw/issues/946) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
-8. ❌ Merged PR [#75379](undefined) in [apache/airflow](https://github.com/apache/airflow)
-9. ❌ Merged PR [#76881](undefined) in [apache/airflow](https://github.com/apache/airflow)
-10. 🔒 Closed issue [#1267](https://github.com/python/python-docs-zh-tw/issues/1267) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+1. ❌ Merged PR [#1234](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+2. ❌ Merged PR [#1233](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+3. ❌ Merged PR [#1232](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+4. ❌ Merged PR [#832](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+5. 🔒 Closed issue [#831](https://github.com/python/python-docs-zh-tw/issues/831) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+6. 🔒 Closed issue [#829](https://github.com/python/python-docs-zh-tw/issues/829) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+7. ❌ Merged PR [#830](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+8. ❌ Closed PR [#833](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+9. 🗣 Commented on [#1285](https://github.com/python/python-docs-zh-tw/pull/1285#issuecomment-8184268577) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
+10. ❌ Closed PR [#1285](undefined) in [python/python-docs-zh-tw](https://github.com/python/python-docs-zh-tw)
 <!--END_SECTION:activity-->
 
   </details>
